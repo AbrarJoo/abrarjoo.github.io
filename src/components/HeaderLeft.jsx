@@ -41,7 +41,7 @@ const HeaderLeft = () => {
         </a>
 
         <a
-          href="#experience"
+          href="#About"
           className="flex flex-col items-center justify-center"
         >
           <BiBookOpen className="text-2xl" />
@@ -49,7 +49,7 @@ const HeaderLeft = () => {
         </a>
 
         <a
-          href="#projects"
+          href="#Projects"
           className="flex flex-col items-center justify-center"
         >
           <BiCode className="text-2xl" />
@@ -57,7 +57,7 @@ const HeaderLeft = () => {
         </a>
 
         <a
-          href="#contact"
+          href="#Contact"
           className="flex flex-col items-center justify-center"
         >
           <BiMailSend className="text-2xl" />
