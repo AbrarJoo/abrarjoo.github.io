@@ -1,111 +1,16 @@
-# 🌐 Abrar Joo — Personal Portfolio
+# React + Vite
 
-My personal developer portfolio website, built to showcase my **skills, projects, certifications, and journey as a Computer Science student**.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-🔗 **Live Website:** [abrarjoo.github.io](https://abrarjoo.github.io/)
+Currently, two official plugins are available:
 
-## 👨‍💻 About
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-This website serves as my personal portfolio and a central place to showcase my work as I continue learning and developing my skills in **web development and computer science**.
+## React Compiler
 
-The portfolio will evolve as I learn new technologies, build more projects, and gain experience.
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## ✨ Features
+## Expanding the ESLint configuration
 
-* 👋 Personal introduction
-* 🧑‍💻 About me section
-* 🛠️ Technical skills
-* 📂 Projects
-* 📜 Certifications
-* 🎓 Education
-* 📱 Responsive design
-* ⚡ Interactive JavaScript elements
-* 🌐 Deployed using GitHub Pages
-
-## 🛠️ Technologies
-
-* **HTML5** — Website structure
-* **CSS3** — Styling and responsive design
-* **JavaScript** — Interactivity and dynamic behavior
-* **Git & GitHub** — Version control and hosting
-* **GitHub Pages** — Deployment
-
-## 📂 Project Structure
-
-```text
-abrarjoo.github.io/
-│
-├── .github/
-│   └── workflows/
-│
-├── index.html
-├── styles.css
-├── script.js
-└── README.md
-```
-
-## 🚀 Running Locally
-
-Clone the repository:
-
-```bash
-git clone https://github.com/AbrarJoo/abrarjoo.github.io.git
-```
-
-Navigate into the project:
-
-```bash
-cd abrarjoo.github.io
-```
-
-Then open `index.html` in your browser.
-
-For development, you can use the **Live Server** extension in VS Code.
-
-## 🌍 Deployment
-
-The website is deployed using **GitHub Pages**.
-
-Every update to the repository can be deployed to the live portfolio through the GitHub Pages workflow.
-
-## 📜 Certifications
-
-The portfolio includes my completed certifications and learning achievements, with links to the respective certificates where applicable.
-
-## 📌 Current Focus
-
-I'm currently building my skills in:
-
-* JavaScript
-* React
-* Frontend Development
-* Data Structures & Algorithms
-* Full-Stack Web Development
-
-My goal is to turn these skills into practical projects and eventually work as a **Software Engineer / Full-Stack Developer**.
-
-## 🔮 Future Improvements
-
-Planned improvements include:
-
-* [ ] Rebuild and further improve the portfolio
-* [ ] Add more projects
-* [ ] Add React-based projects
-* [ ] Improve animations and interactions
-* [ ] Add full-stack projects
-* [ ] Improve accessibility and performance
-* [ ] Add more certifications and achievements
-
-## 👤 Author
-
-**Abrar Joo**
-
-Computer Science Student & Aspiring Software Engineer
-
-🔗 **GitHub:** [@AbrarJoo](https://github.com/AbrarJoo)
-
-🌐 **Portfolio:** [abrarjoo.github.io](https://abrarjoo.github.io/)
-
----
-
-⭐ If you find this portfolio useful or interesting, feel free to explore the repository and check out my other projects.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
