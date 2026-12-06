@@ -25,10 +25,10 @@ const Contact = () => {
   return (
     <div
       id="Contact"
-      className="flex min-h-screen w-full flex-col items-center justify-center gap-12 p-8 md:p-16"
+      className="flex min-h-screen w-full scroll-mt-20 flex-col items-center justify-center gap-12 p-8 md:scroll-mt-0 md:p-16"
     >
-      <h1 className="text-center text-5xl font-light text-teal-600 md:text-6xl">
-        Get in <span className="text-teal-900">Touch</span>
+      <h1 className="text-center text-5xl font-light md:text-6xl">
+        Get in <span className="text-teal-500">Touch</span>
       </h1>
 
       <p className="max-w-xl text-center text-gray-400">
@@ -75,7 +75,7 @@ const Contact = () => {
           <textarea
             id="message"
             name="message"
-            rows="5"
+            rows={5}
             placeholder="Write your message..."
             required
             className="resize-none rounded-lg border border-gray-700 bg-gray-800 p-3 text-white outline-none transition focus:border-teal-500"

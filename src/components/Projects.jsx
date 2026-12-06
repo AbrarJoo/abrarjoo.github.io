@@ -57,7 +57,7 @@ const Projects = () => {
   return (
     <div
       id="Projects"
-      className="flex min-h-screen w-full flex-col items-center justify-center gap-20 p-10 md:p-16 xl:px-32"
+      className="flex min-h-screen w-full scroll-mt-20 flex-col items-center justify-center gap-20 p-10 md:scroll-mt-0 md:p-16 xl:px-32"
     >
       <h1 className="text-center text-5xl font-light">
         My <span className="text-teal-500">Projects</span>
@@ -67,11 +67,16 @@ const Projects = () => {
         {projects.map((project) => (
           <div
             key={project.title}
-            className="cursor-pointer space-y-4 rounded-lg border-2 border-teal-500 px-8 py-10 text-left transition-all duration-200 hover:scale-105 hover:bg-teal-50/5"
+            className="space-y-4 rounded-lg border-2 border-teal-500 px-8 py-10 text-left transition-all duration-200 hover:scale-105 hover:bg-teal-50/5"
           >
             {/* Screenshot placeholder */}
-            <div className="flex h-40 items-center justify-center rounded-lg bg-gray-800 text-gray-400">
-              <img src={project.image} />
+            <div className="flex h-40 items-center justify-center overflow-hidden rounded-lg bg-gray-800 text-gray-400">
+              <img
+                src={project.image}
+                alt={`${project.title} screenshot`}
+                loading="lazy"
+                className="h-full w-full rounded-lg object-cover"
+              />
             </div>
 
             <h2 className="text-2xl font-semibold">{project.title}</h2>

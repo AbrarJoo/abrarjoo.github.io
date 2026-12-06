@@ -22,7 +22,7 @@ import {
   SiLinux,
 } from "react-icons/si";
 
-const Education = () => {
+const Skills = () => {
   const skillGroups = [
     {
       title: "Programming Languages",
@@ -74,7 +74,7 @@ const Education = () => {
   return (
     <div
       id="About"
-      className="flex min-h-screen w-full flex-col items-center justify-center gap-12 px-5 py-20"
+      className="flex min-h-screen w-full scroll-mt-20 flex-col items-center justify-center gap-12 px-5 py-20 md:scroll-mt-0"
     >
       {/* Heading */}
       <div className="text-center">
@@ -179,4 +179,4 @@ const Education = () => {
   );
 };
 
-export default Education;
+export default Skills;
