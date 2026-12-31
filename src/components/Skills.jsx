@@ -1,4 +1,3 @@
-
 import {
   BiBook,
   BiCodeAlt,
@@ -13,7 +12,7 @@ import {
   SiJavascript,
   SiPython,
   SiC,
-  // SiCplusplus,
+  SiCplusplus,
   SiReact,
   SiTailwindcss,
   SiHtml5,
@@ -31,7 +30,7 @@ const Skills = () => {
         { name: "JavaScript", icon: <SiJavascript /> },
         { name: "Python", icon: <SiPython /> },
         { name: "C", icon: <SiC /> },
-        // { name: "C++", icon: <SiCplusplus /> },
+        { name: "C++", icon: <SiCplusplus /> },
       ],
     },
     {
@@ -104,13 +103,9 @@ const Skills = () => {
                 Islamic University of Science and Technology
               </p>
 
-              <p className="mt-2 text-sm text-gray-400">
-                IUST Kashmir
-              </p>
+              <p className="mt-2 text-sm text-gray-400">IUST Kashmir</p>
 
-              <p className="mt-3 text-sm text-gray-500">
-                2025 – Expected 2028
-              </p>
+              <p className="mt-3 text-sm text-gray-500">2025 – Expected 2028</p>
 
               <span className="mt-3 inline-block rounded-full bg-teal-500/10 px-3 py-1 text-xs text-teal-400">
                 Currently Pursuing
@@ -123,7 +118,9 @@ const Skills = () => {
         <div className="rounded-2xl border border-gray-700 bg-gray-900 p-6 transition-all duration-300 hover:border-teal-500">
           <div className="mb-6 flex items-center gap-3">
             <BiBook className="text-3xl text-teal-500" />
-            <h3 className="text-2xl font-semibold text-white">Technical Skills</h3>
+            <h3 className="text-2xl font-semibold text-white">
+              Technical Skills
+            </h3>
           </div>
 
           <div className="space-y-6">
@@ -168,9 +165,7 @@ const Skills = () => {
             >
               <h4 className="font-semibold text-white">{cert.name}</h4>
 
-              <p className="mt-2 text-sm text-teal-400">
-                View Certificate →
-              </p>
+              <p className="mt-2 text-sm text-teal-400">View Certificate →</p>
             </a>
           ))}
         </div>
